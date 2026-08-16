@@ -1,0 +1,6 @@
+{
+  "name": "PTV Pension Fund - Bank Reconciliation",
+  "description": "Automated bank statement and bank book reconciliation tool for PTV Headquarters Accounts Department.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
